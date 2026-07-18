@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexusToons - A sua plataforma definitiva de Manhwas em português. Leia os melhores webtoons de ação, romance, fantasia e muito mais com carregamento ultra-rápido!">
+    <title>NexusToons | Explore o Universo dos Manhwas</title>
+    <!-- Google Fonts: Space Grotesk & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="#" class="logo" id="logoLink">
+                <span class="logo-accent">Nexus</span>Toons
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#trending" class="nav-link">Populares</a></li>
+                    <li><a href="#genres" class="nav-link">Gêneros</a></li>
+                    <li><a href="#schedule" class="nav-link">Calendário</a></li>
+                    <li><a href="#features" class="nav-link">Vantagens</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Buscar manhwa..." id="searchInput">
+                    <button class="search-btn" aria-label="Pesquisar"><i class="fas fa-search"></i></button>
+                    <div class="search-results-dropdown" id="searchResults"></div>
+                </div>
+                <button class="btn btn-secondary btn-icon" id="themeToggle" aria-label="Alternar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn btn-primary" id="btnRegister">Entrar</button>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Menu de Navegação">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-wrapper">
+            <div class="hero-bg-overlay"></div>
+            <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/hero_banner_1784402366159.jpg" alt="Rei Caçador Destaque" class="hero-bg-image" id="heroBgImage">
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-row">
+                    <span class="badge badge-accent"><i class="fas fa-fire"></i> Destaque da Semana</span>
+                    <span class="badge badge-outline">Ação / Sistema</span>
+                    <span class="rating"><i class="fas fa-star text-gold"></i> 4.9</span>
+                </div>
+                <h1 class="hero-title">O Retorno do Rei Caçador de Rank-SSS</h1>
+                <p class="hero-description">
+                    Após ser traído na masmorra mais profunda de rank Divino, o caçador mais forte da humanidade acorda 10 anos no passado. Munido com o conhecimento do futuro e um sistema exclusivo de evolução, sua vingança acaba de começar.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">124</span>
+                        <span class="stat-label">Capítulos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">4.8M</span>
+                        <span class="stat-label">Visualizações</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">Ativo</span>
+                        <span class="stat-label">Status</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#reader-modal" class="btn btn-primary btn-lg" id="btnReadHero">
+                        <i class="fas fa-book-open"></i> Ler Agora
+                    </a>
+                    <button class="btn btn-secondary btn-lg btn-favorite" id="btnFavoriteHero">
+                        <i class="far fa-heart"></i> Adicionar à Lista
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll-indicator">
+            <span class="mouse-scroll"></span>
+            <p>Role para explorar</p>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section class="trending-section" id="trending">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title-wrapper">
+                    <span class="section-subtitle">Os mais lidos</span>
+                    <h2 class="section-title">Manhwas em Alta</h2>
+                </div>
+                <div class="carousel-nav">
+                    <button class="carousel-arrow prev" id="btnPrevTrend" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-arrow next" id="btnNextTrend" aria-label="Próximo"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+            
+            <div class="trending-cards-wrapper" id="trendingSlider">
+                <!-- Trending Card 1 -->
+                <div class="manhwa-card" data-genre="action">
+                    <div class="card-image-wrapper">
+                        <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/manhwa_action_1784402376304.jpg" alt="O Imperador da Lâmina de Fogo">
+                        <div class="card-overlay">
+                            <span class="card-rating"><i class="fas fa-star text-gold"></i> 4.8</span>
+                            <div class="card-hover-actions">
+                                <button class="btn-card-action" aria-label="Favoritar"><i class="far fa-heart"></i></button>
+                                <button class="btn btn-primary btn-sm btn-read-card">Ler</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-genre">Murim / Ação</span>
+                        <h3 class="card-title">O Imperador da Lâmina de Fogo</h3>
+                        <div class="card-footer">
+                            <span class="card-chapters">Cap. 86</span>
+                            <span class="card-status status-active">Semanal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trending Card 2 -->
+                <div class="manhwa-card" data-genre="romance">
+                    <div class="card-image-wrapper">
+                        <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/manhwa_romance_1784402388450.jpg" alt="A Reencarnação da Imperatriz Sombria">
+                        <div class="card-overlay">
+                            <span class="card-rating"><i class="fas fa-star text-gold"></i> 4.9</span>
+                            <div class="card-hover-actions">
+                                <button class="btn-card-action" aria-label="Favoritar"><i class="far fa-heart"></i></button>
+                                <button class="btn btn-primary btn-sm btn-read-card">Ler</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-genre">Romance / Fantasia</span>
+                        <h3 class="card-title">A Reencarnação da Imperatriz Sombria</h3>
+                        <div class="card-footer">
+                            <span class="card-chapters">Cap. 48</span>
+                            <span class="card-status status-active">Quinzenal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trending Card 3 -->
+                <div class="manhwa-card" data-genre="system">
+                    <div class="card-image-wrapper">
+                        <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/manhwa_system_1784402398887.jpg" alt="Caçador de Masmorras Autônomo">
+                        <div class="card-overlay">
+                            <span class="card-rating"><i class="fas fa-star text-gold"></i> 4.7</span>
+                            <div class="card-hover-actions">
+                                <button class="btn-card-action" aria-label="Favoritar"><i class="far fa-heart"></i></button>
+                                <button class="btn btn-primary btn-sm btn-read-card">Ler</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-genre">Sistema / RPG</span>
+                        <h3 class="card-title">Caçador de Masmorras Autônomo</h3>
+                        <div class="card-footer">
+                            <span class="card-chapters">Cap. 112</span>
+                            <span class="card-status status-active">Semanal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trending Card 4 -->
+                <div class="manhwa-card" data-genre="fantasy">
+                    <div class="card-image-wrapper">
+                        <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/manhwa_fantasy_1784402409203.jpg" alt="O Mago Supremo da Academia Imperial">
+                        <div class="card-overlay">
+                            <span class="card-rating"><i class="fas fa-star text-gold"></i> 4.6</span>
+                            <div class="card-hover-actions">
+                                <button class="btn-card-action" aria-label="Favoritar"><i class="far fa-heart"></i></button>
+                                <button class="btn btn-primary btn-sm btn-read-card">Ler</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-genre">Fantasia / Magia</span>
+                        <h3 class="card-title">O Mago Supremo da Academia Imperial</h3>
+                        <div class="card-footer">
+                            <span class="card-chapters">Cap. 93</span>
+                            <span class="card-status status-completed">Concluído</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Genre Filter Section -->
+    <section class="genres-section" id="genres">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Escolha sua aventura</span>
+                <h2 class="section-title">Navegar por Gêneros</h2>
+                
+                <div class="genre-tabs" id="genreTabs">
+                    <button class="genre-tab active" data-filter="all">Todos</button>
+                    <button class="genre-tab" data-filter="action">Ação / Murim</button>
+                    <button class="genre-tab" data-filter="romance">Romance / Reencarnação</button>
+                    <button class="genre-tab" data-filter="system">Sistema / Portal</button>
+                    <button class="genre-tab" data-filter="fantasy">Fantasia / Magia</button>
+                </div>
+            </div>
+
+            <div class="genres-grid-container" id="genresGrid">
+                <!-- Dynamically filtered manhwas will display here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Schedule Section -->
+    <section class="schedule-section" id="schedule">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title-wrapper">
+                    <span class="section-subtitle">Fique por dentro</span>
+                    <h2 class="section-title">Calendário de Lançamentos</h2>
+                </div>
+                <p class="section-desc">Descubra os dias em que seus manhwas favoritos ganham novos capítulos traduzidos.</p>
+            </div>
+
+            <div class="schedule-container">
+                <!-- Day Column Selector for Mobile -->
+                <div class="schedule-days-tabs" id="scheduleDayTabs">
+                    <button class="day-tab active" data-day="seg">Seg</button>
+                    <button class="day-tab" data-day="ter">Ter</button>
+                    <button class="day-tab" data-day="qua">Qua</button>
+                    <button class="day-tab" data-day="qui">Qui</button>
+                    <button class="day-tab" data-day="sex">Sex</button>
+                    <button class="day-tab" data-day="fds">Fim de Sem.</button>
+                </div>
+
+                <!-- Schedule Content Grid -->
+                <div class="schedule-grid" id="scheduleGrid">
+                    <!-- Monday -->
+                    <div class="schedule-column active" id="col-seg" data-day="seg">
+                        <div class="column-header">
+                            <h3>Segunda-Feira</h3>
+                        </div>
+                        <div class="column-releases">
+                            <div class="release-item">
+                                <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/manhwa_action_1784402376304.jpg" alt="Lâmina de Fogo">
+                                <div class="release-details">
+                                    <h4>O Imperador da Lâmina de Fogo</h4>
+                                    <span>Capítulo 87 às 10h</span>
+                                </div>
+                            </div>
+                            <div class="release-item">
+                                <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/hero_banner_1784402366159.jpg" alt="Rei Caçador">
+                                <div class="release-details">
+                                    <h4>O Retorno do Rei Caçador SSS</h4>
+                                    <span>Capítulo 125 às 14h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tuesday -->
+                    <div class="schedule-column" id="col-ter" data-day="ter">
+                        <div class="column-header">
+                            <h3>Terça-Feira</h3>
+                        </div>
+                        <div class="column-releases">
+                            <div class="release-item">
+                                <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/manhwa_system_1784402398887.jpg" alt="Masmorras Autônomo">
+                                <div class="release-details">
+                                    <h4>Caçador de Masmorras Autônomo</h4>
+                                    <span>Capítulo 113 às 11h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Wednesday -->
+                    <div class="schedule-column" id="col-qua" data-day="qua">
+                        <div class="column-header">
+                            <h3>Quarta-Feira</h3>
+                        </div>
+                        <div class="column-releases">
+                            <div class="release-item">
+                                <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/manhwa_romance_1784402388450.jpg" alt="Imperatriz Sombria">
+                                <div class="release-details">
+                                    <h4>A Reencarnação da Imperatriz Sombria</h4>
+                                    <span>Capítulo 49 às 18h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Thursday -->
+                    <div class="schedule-column" id="col-qui" data-day="qui">
+                        <div class="column-header">
+                            <h3>Quinta-Feira</h3>
+                        </div>
+                        <div class="column-releases">
+                            <div class="release-item">
+                                <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/manhwa_fantasy_1784402409203.jpg" alt="Mago Supremo">
+                                <div class="release-details">
+                                    <h4>O Mago Supremo da Academia</h4>
+                                    <span>Capítulo 94 às 13h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Friday -->
+                    <div class="schedule-column" id="col-sex" data-day="sex">
+                        <div class="column-header">
+                            <h3>Sexta-Feira</h3>
+                        </div>
+                        <div class="column-releases">
+                            <div class="release-item">
+                                <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/hero_banner_1784402366159.jpg" alt="Rei Caçador">
+                                <div class="release-details">
+                                    <h4>O Retorno do Rei Caçador SSS</h4>
+                                    <span>Capítulo Extra às 20h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Weekend -->
+                    <div class="schedule-column" id="col-fds" data-day="fds">
+                        <div class="column-header">
+                            <h3>Fim de Semana</h3>
+                        </div>
+                        <div class="column-releases">
+                            <div class="release-item">
+                                <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/manhwa_action_1784402376304.jpg" alt="Lâmina de Fogo">
+                                <div class="release-details">
+                                    <h4>O Imperador da Lâmina de Fogo</h4>
+                                    <span>Capítulo Especial às 12h</span>
+                                </div>
+                            </div>
+                            <div class="release-item">
+                                <img src="C:/Users/Vitor Teo/.gemini/antigravity-cli/brain/041504c4-4f06-452d-bfe9-57f00ad0d552/manhwa_romance_1784402388450.jpg" alt="Imperatriz Sombria">
+                                <div class="release-details">
+                                    <h4>A Reencarnação da Imperatriz Sombria</h4>
+                                    <span>Extra Romance às 16h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Features / Advantages -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Por que escolher nossa plataforma?</span>
+                <h2 class="section-title">A Melhor Experiência de Leitura</h2>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Carregamento Ultrarápido</h3>
+                    <p>Imagens otimizadas com entrega via CDN garantindo que os capítulos carreguem instantaneamente sem travar.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Leitor Customizável</h3>
+                    <p>Escolha o modo de rolagem, tamanho das imagens, ajuste o brilho e ative o auto-scroll para ler confortavelmente.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cloud-download-alt"></i>
+                    </div>
+                    <h3>Sincronização offline</h3>
+                    <p>Salve seus capítulos no aplicativo móvel e leia quando e onde quiser, mesmo sem conexão à internet.</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Comunidade Ativa</h3>
+                    <p>Comente cada página, compartilhe teorias com milhares de fãs e interaja com os tradutores na hora.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-container-inner">
+                <div class="cta-content">
+                    <h2>Não Perca Nenhum Lançamento!</h2>
+                    <p>Inscreva-se na nossa newsletter e receba notificações instantâneas direto no seu e-mail assim que um novo capítulo do seu manhwa favorito for lançado.</p>
+                    <form class="cta-form" id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" placeholder="Digite seu melhor e-mail" required id="newsletterEmail">
+                            <button type="submit" class="btn btn-primary btn-lg">Cadastrar</button>
+                        </div>
+                    </form>
+                    <div id="newsletterSuccess" class="newsletter-success">
+                        <i class="fas fa-check-circle"></i> Obrigado! Você foi inscrito com sucesso.
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <div class="floating-cards">
+                        <div class="floating-card c1">
+                            <i class="fas fa-bell text-accent"></i>
+                            <div>
+                                <strong>Novo Capítulo!</strong>
+                                <p>Cap. 125 de Caçador SSS</p>
+                            </div>
+                        </div>
+                        <div class="floating-card c2">
+                            <i class="fas fa-bookmark text-gold"></i>
+                            <div>
+                                <strong>Adicionado!</strong>
+                                <p>Imperatriz Sombria</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand-col">
+                <a href="#" class="logo">
+                    <span class="logo-accent">Nexus</span>Toons
+                </a>
+                <p class="footer-desc">
+                    O NexusToons é a sua melhor fonte de entretenimento coreano em português. Traduzindo com amor e paixão para todos os fãs de webtoons no Brasil.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-nav-col">
+                <h3>Plataforma</h3>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#trending">Mais Lidos</a></li>
+                    <li><a href="#genres">Navegar Gêneros</a></li>
+                    <li><a href="#schedule">Cronograma</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-nav-col">
+                <h3>Suporte & Info</h3>
+                <ul>
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav-col">
+                <h3>Apoie a Scan</h3>
+                <p class="footer-support-text">Quer nos ajudar a traduzir mais rápido e manter os servidores online? Considere fazer uma doação.</p>
+                <button class="btn btn-secondary btn-icon-left w-100" style="margin-top: 15px;"><i class="fas fa-heart text-accent"></i> Apoiar NexusToons</button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 NexusToons. Todos os direitos reservados. Este é um site de portfólio demonstrativo.</p>
+                <p>Desenvolvido com <i class="fas fa-code text-accent"></i> para leitores de Manhwas.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Reader Preview Modal (Mockup) -->
+    <div class="reader-modal" id="readerModal">
+        <div class="modal-content">
+            <button class="modal-close" id="btnModalClose" aria-label="Fechar Modal">&times;</button>
+            <div class="modal-header-info">
+                <h3 id="modalTitle">Leitor NexusToons</h3>
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 5px;">
+                    <p id="modalSubtitle" style="margin: 0;">Visualização do Capítulo 1</p>
+                    <div class="reader-chapter-select-wrapper">
+                        <label for="readerChapterSelect" style="font-size: 0.8rem; color: var(--text-muted); margin-right: 5px;">Capítulo:</label>
+                        <select id="readerChapterSelect" class="reader-chapter-select">
+                            <option value="1">Capítulo 1</option>
+                            <option value="2">Capítulo 2</option>
+                            <option value="3">Capítulo 3</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-body-reader">
+                <div class="reader-page-mock" id="readerPagesContainer">
+                    <!-- Dynamic pages/panels loaded by app.js -->
+                </div>
+            </div>
+            <div class="modal-footer-nav">
+                <button class="btn btn-secondary" id="btnPrevModalChapter"><i class="fas fa-arrow-left"></i> Anterior</button>
+                <span class="page-indicator" id="readerPageIndicator">Capítulo 1</span>
+                <button class="btn btn-primary" id="btnNextModalChapter">Próximo <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login/Register Modal -->
+    <div class="auth-modal" id="authModal">
+        <div class="auth-modal-content">
+            <button class="modal-close" id="btnAuthClose" aria-label="Fechar">&times;</button>
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="tabLogin">Entrar</button>
+                <button class="auth-tab" id="tabRegister">Cadastrar</button>
+            </div>
+            <form class="auth-form" id="authForm">
+                <div class="form-group-field">
+                    <label for="authEmail">E-mail</label>
+                    <input type="email" id="authEmail" placeholder="seuemail@exemplo.com" required>
+                </div>
+                <div class="form-group-field">
+                    <label for="authPassword">Senha</label>
+                    <input type="password" id="authPassword" placeholder="Sua senha secreta" required>
+                </div>
+                <div class="form-group-field register-only" style="display: none;">
+                    <label for="authUsername">Nome de Usuário</label>
+                    <input type="text" id="authUsername" placeholder="ex: hunter_solotrack">
+                </div>
+                <button type="submit" class="btn btn-primary w-100" id="btnSubmitAuth">Entrar na Plataforma</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
