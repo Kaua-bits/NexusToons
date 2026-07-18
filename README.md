@@ -54,9 +54,3 @@ Para evitar placeholders genéricos, foram geradas 5 ilustrações exclusivas em
 > 💡 **Nota de Portabilidade**: As imagens estão atualmente referenciadas através de caminhos absolutos do diretório cache da IA para renderizarem instantaneamente no seu navegador. Se mover o projeto para outra pasta ou servidor web remoto, basta criar uma pasta `assets` no mesmo nível do `index.html` e salvar as imagens nela, alterando as referências no `index.html` e `app.js` de volta para `assets/nome_da_imagem.jpg`.
 
 ---
-
-## 🚀 Como Executar
-
-1. Abra a pasta do projeto `C:\Users\Vitor Teo\manhwa-landing-page`.
-2. Dê um duplo clique no arquivo **[index.html](file:///C:/Users/Vitor%20Teo/manhwa-landing-page/index.html)** para abri-lo diretamente em qualquer navegador moderno.
-3. Teste os botões interativos (Busca, Favoritos, Filtro de Gêneros, Calendário, Botão "Ler Agora" e Alternância de Tema).
